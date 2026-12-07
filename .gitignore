@@ -1,0 +1,18 @@
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+cache/
+# model weights: research/non-commercial licences, not redistributable. Fetch with scripts/download_models.py (hash-pinned);
+# locally trained demo nets are reproduced by scripts/train_unet.py
+models/*
+!models/.gitkeep
+# datasets (fetch with scripts/download_datasets.py)
+data/*
+!data/.gitkeep
+# run outputs and local history
+results/
+# large demo recording (the 60 s cut is kept)
+demo/neural_imaging_lab_demo.mp4
+.DS_Store
